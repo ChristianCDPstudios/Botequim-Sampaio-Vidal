@@ -37,6 +37,16 @@ body {
   object-fit: cover;
   background: #f3e7d2;
 }
+.brand-logo.brand-logo-wide {
+  width: 182px;
+  height: 67px;
+  flex-basis: 182px;
+  border: 1px solid rgba(223, 189, 128, .7);
+  border-radius: 2px;
+  object-fit: cover;
+  background: #142b42;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .28);
+}
 .brand-name { color: #f3e7d2; font-size: 15px; }
 .brand-name strong { color: #dfbd80; font-size: 10px; }
 .site-nav { color: rgba(243, 231, 210, .82); }
@@ -244,6 +254,36 @@ body {
 }
 .visit-content .eyebrow { color: #dfbd80; }
 .visit-section h2 em { color: #dfbd80; }
+.message-button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: min(100%, 310px);
+  margin-top: 21px;
+  padding: 12px 14px;
+  border: 1px solid rgba(223, 189, 128, .62);
+  background: rgba(31, 18, 11, .26);
+  color: #f3e7d2;
+  transition: background .2s ease, border-color .2s ease;
+}
+.message-button:hover, .message-button:focus-visible {
+  border-color: #dfbd80;
+  background: rgba(31, 18, 11, .55);
+}
+.message-button:focus-visible { outline: 2px solid #dfbd80; outline-offset: 3px; }
+.message-icon { width: 25px; height: 25px; flex: 0 0 25px; color: #dfbd80; }
+.message-icon path:first-child {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.message-icon path:last-child { fill: currentColor; }
+.message-button strong, .message-button small { display: block; }
+.message-button strong { font-size: 10px; }
+.message-button small { margin-top: 4px; color: rgba(243, 231, 210, .66); font-size: 8px; }
+.message-arrow { margin-left: auto; color: #dfbd80; font-size: 14px; }
 .map-panel { min-height: 430px; background: #3b2417; }
 .map-panel > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .map-panel-shade { position: absolute; inset: 0; background: linear-gradient(180deg, transparent 42%, rgba(28, 17, 10, .63)); }
@@ -260,6 +300,7 @@ body {
 @media (max-width: 650px) {
   .site-header { background-size: auto, auto, auto; }
   .brand-logo { width: 42px; height: 42px; flex-basis: 42px; }
+  .brand-logo.brand-logo-wide { width: 155px; height: 57px; flex-basis: 155px; }
   .brand-name { font-size: 12px; }
   .brand-name strong { font-size: 8px; }
   .hero { min-height: 0; padding-top: 50px; }
@@ -284,6 +325,7 @@ body {
   .menu-label { font-size: 7px; }
   .map-panel { min-height: 280px; }
   .footer-brand .brand-logo { width: 38px; height: 38px; flex-basis: 38px; }
+  .footer-brand .brand-logo.brand-logo-wide { width: 155px; height: 57px; flex-basis: 155px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
